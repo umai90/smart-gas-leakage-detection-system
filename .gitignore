@@ -1,0 +1,56 @@
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.map
+*.bin
+
+# Arduino IDE temp files
+*.bak
+*.tmp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Python cache (if any scripts)
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+logs/
+
+# Node (if web dashboard added later)
+node_modules/
+npm-debug.log*
+
+# Environment / secrets
+.env
+*.env
+secrets.h
+config_secrets.h
+
+# Report source edits
+*.docx~
+~$*.docx
+
+# Compiled binaries
+*.o
+*.a
